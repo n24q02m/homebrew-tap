@@ -16,8 +16,7 @@ name: CD
         required: false
         default: ""
 
-permissions:
-  contents: read
+permissions: {}
 
 # ci-policy: allow concurrency reason: a cancelled bump strands a pushed branch or an unmerged pull request
 concurrency:
@@ -31,8 +30,15 @@ jobs:
   bump:
     name: bump ${{ inputs.package }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     timeout-minutes: 90
     steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+          disable-telemetry: true
       - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: app-token
         with:
@@ -40,10 +46,14 @@ jobs:
           private-key: ${{ secrets.CI_APP_KEY }}
           owner: ${{ github.repository_owner }}
           repositories: homebrew-tap
+          permission-contents: write
+          permission-pull-requests: write
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          enable-cache: false
       - name: Rewrite the formula and its lock files
         id: bump
         env:
