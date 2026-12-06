@@ -1,7 +1,7 @@
-# n24q02m-mnemo 2.27.1: every runtime dependency, exported from
-# n24q02m/mnemo@v2.27.1 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/mnemo/releases/download/v2.27.1/requirements.lock
-# (sha256 bef62bc99906308c6217c5e43fa5cd669764b3941dc33bd14005785fb6206086).
+# n24q02m-mnemo 2.28.0: every runtime dependency, exported from
+# n24q02m/mnemo@v2.28.0 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/mnemo/releases/download/v2.28.0/requirements.lock
+# (sha256 58345cce8c3b4f4b42dd06e674f563a463702d41af27009897e69967be9fe81c).
 aiofile==3.12.3 \
     --hash=sha256:5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017 \
     --hash=sha256:caa6aa746b5e47e2165f7abd741b6415e49cf4d44fddc0f61844612cc3924d41
@@ -392,13 +392,13 @@ fastmcp-tasks==4.2.7 \
     --hash=sha256:40528cff58d79c642f2579e7f419c172f19c9edd4d50635786994077690ff957 \
     --hash=sha256:6d3a9e86c0d7ce65ba0ddff141d2f8402c0c8a86bd0c26eec3e1748a964fd596
     # via fastmcp
-fastretrieval==1.17.0 \
-    --hash=sha256:b2f2a1d2fcb259d3570b8e7885e4b0c1db4af93168fe5d7f84741004f3e7a6ef \
-    --hash=sha256:bb1dd7bb15ce050b4b115ad1d34b8a6da1cc07acd9558724b35166a969d5cd81
+fastretrieval==1.18.0 \
+    --hash=sha256:0324effefef3d7d65e4ba0db804df83ca0e0a6e11c738272a4812256e35dc169 \
+    --hash=sha256:9424520d9a87b5d20cbd93e5f91a77a55414c37bbd6f91f2a63761cd09f11b91
     # via n24q02m-mnemo
-filelock==4.3.1 \
-    --hash=sha256:4c5ee627c401f1863ac6a0de9a14a28d3bb5f8c730b45e2fd6e5dbc79cf34b9e \
-    --hash=sha256:79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487
+filelock==4.3.2 \
+    --hash=sha256:02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b \
+    --hash=sha256:4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3
     # via
     #   huggingface-hub
     #   n24q02m-mnemo
@@ -622,9 +622,9 @@ mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
     --hash=sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
     # via markdown-it-py
-n24q02m-hull==0.13.0 \
-    --hash=sha256:33944221c3b33e802a8dd99e25a7cbe444fc37d503c86d1b7d7147f15ef0332e \
-    --hash=sha256:f7821c229bd01485a34e88609b4d6b91e82b24f560157ce76324579805ac166d
+n24q02m-hull==0.14.0 \
+    --hash=sha256:54d7f186c6ce7960adb1570410ab8f41e99e66fe9c5d14ccf4fba6c53451868d \
+    --hash=sha256:fc1f10d14ade34dbaa73cdb58ac3ce5a3e6fce2c792485ce27e407971fd40ff3
     # via n24q02m-mnemo
 numpy==2.4.6 \
     --hash=sha256:001fbb8e08d942dd57599e781f2472269ee7f2755fae407b4f67b2f0b17da3f1 \
@@ -750,9 +750,9 @@ pathable==0.6.0 \
     --hash=sha256:6404b8b82aef5ff0fd478934137128b99b12212ba35afdde5525ca4f8388ea58 \
     --hash=sha256:82c4ca6c98c502ad12e0d4e9779b6210afee93c38990988c8c5d1b49bdcdf566
     # via jsonschema-path
-platformdirs==4.14.8 \
-    --hash=sha256:1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392 \
-    --hash=sha256:96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b
+platformdirs==4.14.9 \
+    --hash=sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d \
+    --hash=sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea
     # via
     #   fastmcp-slim
     #   n24q02m-hull
@@ -896,9 +896,9 @@ pydantic-settings==2.14.2 \
     # via
     #   fastmcp-slim
     #   n24q02m-mnemo
-pydocket==0.33.0 \
-    --hash=sha256:8eb308bb504b942ec210507133970877a52546161cd5e2f3ffae1210e5083a98 \
-    --hash=sha256:c43bcfad52886398d057ea8e21d6b71ec797a62de1cff2413488532ca8973c7e
+pydocket==0.33.1 \
+    --hash=sha256:a5ef9a37f6a96dbd4922e5e3ffda8f1d9bb9b85b539c78b99ba4e41ad093a6b2 \
+    --hash=sha256:be55053cc4bcf2592e8f7aab5f9b01c0683de83d9b89514782ca91c12f268ed0
     # via fastmcp-tasks
 pygments==2.21.0 \
     --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9 \
@@ -1410,9 +1410,9 @@ tzdata==2026.6 ; sys_platform == 'win32' \
     --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec \
     --hash=sha256:85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d
     # via pydocket
-uncalled-for==0.6.2 \
-    --hash=sha256:58835db667a85408c7b6d6ad8dfdd74d7713d3be669b46396ba3d2c6a889242d \
-    --hash=sha256:bcac08897ceb7113b52e6c8070eead4da1610ae23e6e0d0e9f2a6c4bba7905cb
+uncalled-for==0.6.3 \
+    --hash=sha256:49aea6916e3f747e086e74694bf0e98dfb6919118fb91f79f9a7e1cdeac595c7 \
+    --hash=sha256:d44a67be315946ff55e75f3dc44baae1ab26834458cbb3efec20f60721e5add4
     # via
     #   fastmcp-slim
     #   pydocket
@@ -1420,9 +1420,9 @@ urllib3==2.8.0 \
     --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
     --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
     # via requests
-uvicorn==0.54.0 \
-    --hash=sha256:505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf \
-    --hash=sha256:a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620
+uvicorn==0.55.0 \
+    --hash=sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c \
+    --hash=sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d
     # via
     #   fastmcp-slim
     #   mcp
