@@ -1,7 +1,7 @@
-# n24q02m-wet 3.27.0: every runtime dependency, exported from
-# n24q02m/wet@v3.27.0 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.27.0/requirements.lock
-# (sha256 8df2114a824df0a594c7121eff16ce5b7ca7718769543e7f68bac0566a9a8328).
+# n24q02m-wet 3.28.0: every runtime dependency, exported from
+# n24q02m/wet@v3.28.0 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.28.0/requirements.lock
+# (sha256 630805eb614a7c437c934fb2db42434292b87102c53416de548eabc20e55578b).
 aiofile==3.12.3 \
     --hash=sha256:5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017 \
     --hash=sha256:caa6aa746b5e47e2165f7abd741b6415e49cf4d44fddc0f61844612cc3924d41
@@ -727,16 +727,16 @@ fastmcp-tasks==4.2.7 \
     --hash=sha256:40528cff58d79c642f2579e7f419c172f19c9edd4d50635786994077690ff957 \
     --hash=sha256:6d3a9e86c0d7ce65ba0ddff141d2f8402c0c8a86bd0c26eec3e1748a964fd596
     # via fastmcp
-fastretrieval==1.17.0 \
-    --hash=sha256:b2f2a1d2fcb259d3570b8e7885e4b0c1db4af93168fe5d7f84741004f3e7a6ef \
-    --hash=sha256:bb1dd7bb15ce050b4b115ad1d34b8a6da1cc07acd9558724b35166a969d5cd81
+fastretrieval==1.18.0 \
+    --hash=sha256:0324effefef3d7d65e4ba0db804df83ca0e0a6e11c738272a4812256e35dc169 \
+    --hash=sha256:9424520d9a87b5d20cbd93e5f91a77a55414c37bbd6f91f2a63761cd09f11b91
     # via n24q02m-wet
 fastuuid==0.14.0 ; sys_platform == 'unreachable' \
     --hash=sha256:178947fc2f995b38497a74172adee64fdeb8b7ec18f2a5934d037641ba265d26
     # via unclecode-litellm
-filelock==4.3.1 \
-    --hash=sha256:4c5ee627c401f1863ac6a0de9a14a28d3bb5f8c730b45e2fd6e5dbc79cf34b9e \
-    --hash=sha256:79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487
+filelock==4.3.2 \
+    --hash=sha256:02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b \
+    --hash=sha256:4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3
     # via
     #   huggingface-hub
     #   n24q02m-hull
@@ -1445,9 +1445,9 @@ multidict==7.2.1 \
     # via
     #   aiohttp
     #   yarl
-n24q02m-hull==0.13.0 \
-    --hash=sha256:33944221c3b33e802a8dd99e25a7cbe444fc37d503c86d1b7d7147f15ef0332e \
-    --hash=sha256:f7821c229bd01485a34e88609b4d6b91e82b24f560157ce76324579805ac166d
+n24q02m-hull==0.14.0 \
+    --hash=sha256:54d7f186c6ce7960adb1570410ab8f41e99e66fe9c5d14ccf4fba6c53451868d \
+    --hash=sha256:fc1f10d14ade34dbaa73cdb58ac3ce5a3e6fce2c792485ce27e407971fd40ff3
     # via n24q02m-wet
 networkx==3.6.1 ; python_full_version < '3.12' \
     --hash=sha256:26b7c357accc0c8cde558ad486283728b65b6a95d85ee1cd66bafab4c8168509 \
@@ -1824,9 +1824,9 @@ pillow==13.0.0 \
     #   n24q02m-wet
     #   pdfplumber
     #   python-pptx
-platformdirs==4.14.8 \
-    --hash=sha256:1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392 \
-    --hash=sha256:96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b
+platformdirs==4.14.9 \
+    --hash=sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d \
+    --hash=sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea
     # via
     #   fastmcp-slim
     #   n24q02m-hull
@@ -2107,9 +2107,9 @@ pydantic-settings==2.16.3 \
     # via
     #   fastmcp-slim
     #   n24q02m-wet
-pydocket==0.33.0 \
-    --hash=sha256:8eb308bb504b942ec210507133970877a52546161cd5e2f3ffae1210e5083a98 \
-    --hash=sha256:c43bcfad52886398d057ea8e21d6b71ec797a62de1cff2413488532ca8973c7e
+pydocket==0.33.1 \
+    --hash=sha256:a5ef9a37f6a96dbd4922e5e3ffda8f1d9bb9b85b539c78b99ba4e41ad093a6b2 \
+    --hash=sha256:be55053cc4bcf2592e8f7aab5f9b01c0683de83d9b89514782ca91c12f268ed0
     # via fastmcp-tasks
 pyee==13.0.1 \
     --hash=sha256:0b931f7c14535667ed4c7e0d531716368715e860b988770fc7eb8578d1f67fc8 \
@@ -2891,9 +2891,9 @@ tzdata==2026.6 \
     #   pandas
     #   pydocket
     #   python-dateutil
-uncalled-for==0.6.2 \
-    --hash=sha256:58835db667a85408c7b6d6ad8dfdd74d7713d3be669b46396ba3d2c6a889242d \
-    --hash=sha256:bcac08897ceb7113b52e6c8070eead4da1610ae23e6e0d0e9f2a6c4bba7905cb
+uncalled-for==0.6.3 \
+    --hash=sha256:49aea6916e3f747e086e74694bf0e98dfb6919118fb91f79f9a7e1cdeac595c7 \
+    --hash=sha256:d44a67be315946ff55e75f3dc44baae1ab26834458cbb3efec20f60721e5add4
     # via
     #   fastmcp-slim
     #   pydocket
@@ -2907,52 +2907,56 @@ urllib3==2.8.0 \
     # via
     #   n24q02m-wet
     #   requests
-uuid-utils==0.19.0 \
-    --hash=sha256:0cff166cf6348e9a705740e6575ce7bc727554a71a6add60b9ceceaaf169002a \
-    --hash=sha256:0da57ba80366ae75307b686376bf437bdc76b3710d52e6ffe012c99a5c800927 \
-    --hash=sha256:0edba30609b6f1d6bc5eb9be5cc90759bf5d0c77f132d2b63fc7c62038b9304e \
-    --hash=sha256:16e68b1a4b81301fa7ba52d500947094226d8b0c1521695746ec57ff0779ff6f \
-    --hash=sha256:21356ba99b82c813c1945054a09ff7ebc1bf55b858b41a6ae084e6ed2c8bb9a9 \
-    --hash=sha256:23868cdc4dfa71021fec6cf43fbb83797345362ac1c866b50dbf17f479587413 \
-    --hash=sha256:2477161656105e787a5f986adb63191b61f129c9d7399b2bce406f87a1407b4d \
-    --hash=sha256:313de97d59dbbb09f4598cece2c799cc233d8673bb075ad7eff442cd485623c2 \
-    --hash=sha256:3c33b5c62cf82d509945c770201b1656448c2560e12931d1a8d698a683e9125d \
-    --hash=sha256:42f53089ba59a2d1777be98db285aa4948169d434421ee1474ce4615215326ea \
-    --hash=sha256:492e621a6aa0d8b4a47cad5e71b9fbbebf5e7af6d0f568daea65d38353f713c1 \
-    --hash=sha256:4b2996bb9d12da9b62f6f4c64a066b26926fa75dbe47b4f8e309e24e187abf1d \
-    --hash=sha256:4e5155902b7779ae7b692ac69e6031f41481d62fa85a530d3725c270799940a0 \
-    --hash=sha256:5c47c7fc35e91a801996477f0d746d506a2e5b47a13accbf41dc29844786c40c \
-    --hash=sha256:68ab7e44d8be02c5d34e2501c465e32747b384c04cf7476de80c01729466a9dc \
-    --hash=sha256:6e137ad199860077c8cf732b71fc8350dbf4bc5e427c01fb82b27dbddd45e370 \
-    --hash=sha256:80e0b37b3ddf60c50c51b869e1b02df61415941aa68bc903f61562fd8df04b18 \
-    --hash=sha256:82573c0e5090732c0ae2e18626e06cb35fe7cfcf6fe9534d4c1638af41d25d36 \
-    --hash=sha256:833edd2b38ef08a324e9f3aed4269d2ab955d4cb66417422eeb3af28a6237427 \
-    --hash=sha256:84929d8c594381c6f1444afa2a25cce9ff7edac99d35e071ebc48275bae83730 \
-    --hash=sha256:96429c78eab28ac71b2121fb47c66783bfe5d06632b5bd5200004707fdc0faad \
-    --hash=sha256:9adf8d69574f0018a25aed0cc194bffacc05fb91b922fdd8e794109c45ad80ed \
-    --hash=sha256:9b9064d96c6fe5e43ff4486722c5c891083a7fa91ee36311286cfd833b4b5562 \
-    --hash=sha256:a416c78167b750186095a0ea950d95b8b4e157e3172fc6ccdc317b6ca2896580 \
-    --hash=sha256:ac37f30acc7fe01266c73f19a686d0ea1fbd22495d81205cc3b572e2fb2293a6 \
-    --hash=sha256:afc1dc05c83163ec58304350ee61d20f1f3285d0e8fb873e4d85a97988c284ad \
-    --hash=sha256:b10d689c0f2715502b7d42426947e3bb5c76ac5ba91ae9bd23afc34283189b82 \
-    --hash=sha256:b244ea25bfe1b34e40fabf8f079d59a9f153b22bd4095842065bb0a9dfaa477b \
-    --hash=sha256:b763ae8f23334ccd95d0b81fb19ee418f38f9e80ebfb521f313a9745280bc07c \
-    --hash=sha256:b8060530a8fa27f11947489c79bc36e6ebb465b2d714945364dc397283309417 \
-    --hash=sha256:bb0c63bfa8d9af4228353b5c1b06917acf76067674d4d741c31d2117a3db09c5 \
-    --hash=sha256:c78d527fddf5495e80032caeca2f140731ef394298ef4cbecaaf51aa2c257e1e \
-    --hash=sha256:cb9ead0aeae67ad2de3f660f2e978ece77e14ad3f2a7082b768e2c75866664a2 \
-    --hash=sha256:ddf61d8443993d683c8d6fcd05cbb711c2655042952850fc0cf25af969e3a213 \
-    --hash=sha256:ebb011b9010ddbd8acd4650896e87db2715f2cfc70fb194c03ebcbf4150d3844 \
-    --hash=sha256:ec330297c09e40b82d613326b57bb381d68535e8a341fa2e501b46791cbdfeec \
-    --hash=sha256:eeaf6b77ed2ec9815988e10d043d1533a1ae8c6535e7fb5479fd7e2e6ad25dff \
-    --hash=sha256:f629f2a4f95e46d99ee673536ab9706899696cdc6686e93314ea756d3b394ce4 \
-    --hash=sha256:fd3bcc556e249bb70b1c7fd78e659a1ebfb5572e7ff2091d096aecbac62edb1c
+uuid-utils==0.20.0 \
+    --hash=sha256:0df152a410874d811c1a959c1e176b5da167f7f8afc0970613776e14b048a3a6 \
+    --hash=sha256:0fe147a2dcd1ebda972093633dc020933ffe9f1670629326b41750b6146cf846 \
+    --hash=sha256:14be3060c8c6331d864a9fc55732c176a2203314d8083b53a0625802b9e029da \
+    --hash=sha256:15a28c2a318e672aee8c9f57c1081f41f04717d8733a3d8ec0effd547943e304 \
+    --hash=sha256:17f16874c2300688050da374d3c6b51fda6db380a5a0e2bf531d26e9e7c2fe1d \
+    --hash=sha256:1a707355b3eeb0c9d8296b8799ad1539dfdeff2046af4b755f16bfc9122383c7 \
+    --hash=sha256:2dfa3fd63cbd9182a3b791f28b3cd15f3bd1f35fccc89a7eda7bb692ff107900 \
+    --hash=sha256:2f3e2f3c99ead69fd56f278a2fd20f9238625b0f2ff5a1e51d09f443a3269ffa \
+    --hash=sha256:3324b142e77ba84aaa45beaed78cd473fba47ba8a2850912fdb2fc90b8d77dbc \
+    --hash=sha256:385a7b26f5e0528c8fcaf2a8a028cae42e69f8ac54b55dbae5732402e623bf64 \
+    --hash=sha256:3a95aee3abd2772d80688a0a727305d2b0113996ae311e70fd02c49a1ca32465 \
+    --hash=sha256:3dc075c7bc58ff19c9b6740ddabee4fa2ad1f3b59e7f7bcf03f29e220dfa65d7 \
+    --hash=sha256:3e0db8f36eff502adbf1c59251033a4c4fa274d89b2679cd8d3414c495883018 \
+    --hash=sha256:4216b9fc8f5080b49d3789a334a0bde75980ee73ebd48a0bbf0d008e208d7366 \
+    --hash=sha256:45081eacc3be5a6d0a9703a025a33fed82cbbe1ff663fca22b53465223ea7be6 \
+    --hash=sha256:4adf799451ac40e894dd938e8a6f7a1049d10141e509d9296cb9df2ddf709285 \
+    --hash=sha256:530307c239707b9f0a7f3fe0c1f07212c749f5248df9fd3590a4feed622b5cb7 \
+    --hash=sha256:67c03a9e6cb179efc3dcc19d46bbea1fda80ed7c9fa1d96aa64b80205e689a9b \
+    --hash=sha256:754182d6fddcf2fca3ee4c9172c8f36a8b1ea42c0a17528c51cfeb2233afdfc1 \
+    --hash=sha256:7b598789e5a230fc74cd29cb26a3f9686624ed2eb566d7628265a3df16cf5b68 \
+    --hash=sha256:7c5d0b3fea52ecb947de45a536eaae98d5e24bca090f6a90649af209cc3a0a79 \
+    --hash=sha256:8100b3f42749413f0d55bbbbaf2550bf20053e01e557ecb5cd5d24d2e8da28ed \
+    --hash=sha256:8b48c069f5bea4428a107b636f34372b1626b7301a0f11802cc07f39cda23aed \
+    --hash=sha256:9041cab3eed118d53225566c428dc2566383f4a6b70f7fb44104251bcf44ecb4 \
+    --hash=sha256:92e9b04017f943003b35aeffecd7b3212471b14f6543aa172569419671d5d059 \
+    --hash=sha256:9e45095e7e1bc2de8d03b106834d432efd08b16de3d3e9d0933dea00066cb16b \
+    --hash=sha256:a9b5b90d2e07e18272d94f416c49b5fdc6fef52d9f1cab52605dc4dac2f3e749 \
+    --hash=sha256:aad2016caaa0b5cb3ef23d6630b8b184308d5f2d1988576fa1abb2e1d9bcd7c6 \
+    --hash=sha256:b36b0b55e4676b60e152bd0d6eb04033c12948771f44785e05f1f32b9076221f \
+    --hash=sha256:bdca3560117615559f23fe94db81ddb059ab5b4bd1e22e33eebf19ff49986cd2 \
+    --hash=sha256:c38d3fc5e4146a0e661bf9f595e4ea1a174b1058b8c3a99648a7f897001efdaa \
+    --hash=sha256:c55cb37dc21a7335fb096f01ace99a9186fd12cbcadac2bf76cb52a22590f962 \
+    --hash=sha256:cabee5e3f20a530387566f89275d2e9bfaf12040fc1c92d78ff4c460c9d28887 \
+    --hash=sha256:ce38a5ed3e51303d4de4d34c8d562fef7c8045d11e89c35889e1122151fce1d5 \
+    --hash=sha256:ceaed1182b6e9f17805bbb37a8764f1c02b8a84a7b2e2ebccc26ae72965974dd \
+    --hash=sha256:d93287f4bdb7276f6e48693dec4cf7332208480d3a42a1ca2713f79a0ff59944 \
+    --hash=sha256:e2c6597a30c45812f9785f5965c4e71c9b16bc0b4aae24097ce0c69b89d8de0b \
+    --hash=sha256:e65af749144a7b4fac62f6b3bc378431c05120a82bf516effb5b8ac7d4093522 \
+    --hash=sha256:f27638ee3d66e9e4e5241afffbc2419e70e1f6851ffc94fc2d031b694a4d4e0a \
+    --hash=sha256:f5b28e1515f524779e1850d2bfc7990ddf0274332345387e1474523c39b73f80 \
+    --hash=sha256:fa5a802954d2b939d1742817e5f714365622e5894fed863fead678ac69eb1fde \
+    --hash=sha256:fa7156ae675e36b468fa677d96c3d1022a8aea52294d2133f9a1f8c754de8851 \
+    --hash=sha256:ffa0842a682f65b565befbfcf792b7b029edfb3cffaeb8dc382c458f49980591
     # via
     #   langchain-core
     #   langsmith
-uvicorn==0.54.0 \
-    --hash=sha256:505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf \
-    --hash=sha256:a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620
+uvicorn==0.55.0 \
+    --hash=sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c \
+    --hash=sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d
     # via
     #   fastmcp-slim
     #   mcp
