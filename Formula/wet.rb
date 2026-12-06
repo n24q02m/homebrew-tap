@@ -1,8 +1,8 @@
 class Wet < Formula
   desc "Streamable HTTP/stdio MCP server and CLI for web extraction and search"
   homepage "https://github.com/n24q02m/wet"
-  url "https://files.pythonhosted.org/packages/38/4f/a1eb108648ddb3fac44751caf7d98f29586797f125fa1d1d4a5180119818/n24q02m_wet-3.27.0-py3-none-any.whl", using: :nounzip
-  sha256 "7f23139995c02c62eef682a7059b31a4c09b063aa96c455925aa8147b03bdc21"
+  url "https://files.pythonhosted.org/packages/2d/a3/aa51ad17791bc654c191ac30149cd3f7f1b50b8d15b2e4ba3fdfee1afe59/n24q02m_wet-3.28.0-py3-none-any.whl", using: :nounzip
+  sha256 "ec14f9f03ad437ee9aa5dfd35d1c7c3064c02855c75eb4878eec6339f400320f"
   license "Apache-2.0"
 
   depends_on "python@3.13"
@@ -18,13 +18,13 @@ class Wet < Formula
   # requirements, `build-lock` the build backends of dependencies that publish only an
   # sdist. scripts/bump.py regenerates both on each bump.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/wet-3.27.0.txt"
-    sha256 "6f19029cf41d461d1d94f66f1c700766b3d5589d1290f5a03fbb5298d2c2229d"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/wet-3.28.0.txt"
+    sha256 "6c88ed8a9be9d36bff30bbe832559b79aa45909673404ac642dead78a37822d8"
   end
 
   resource "build-lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/wet-3.27.0.build.txt"
-    sha256 "e4a28fa79cde76b65e02710165d2b8afe94193a9578c9cb3a476fe39902c78aa"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/wet-3.28.0.build.txt"
+    sha256 "995e9dfaa61a3e023fd80f335f47a8fb3a27c1fc24811d9348796574f1bc251d"
   end
 
   def install
