@@ -2,8 +2,14 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within this repository, please do not disclose it publicly.
+Report privately through GitHub: open the repository's **Security** tab and choose
+**Report a vulnerability**. The report stays visible only to the maintainers until a
+fix ships.
 
-Instead, please report it via GitHub Security Advisories or by contacting the maintainer directly through secure channels.
+Direct link: <https://github.com/n24q02m/homebrew-tap/security/advisories/new>
 
-We take all security issues seriously and will respond to reports as quickly as possible to coordinate a fix and safe disclosure.
+Please do not open a public issue for a security vulnerability.
+
+If the link above returns a 404, private vulnerability reporting is not enabled yet on
+this repository; open an issue asking for it to be turned on, without describing the
+vulnerability.
