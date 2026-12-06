@@ -1,8 +1,8 @@
 class Workspace < Formula
   desc "Google Workspace MCP server and CLI (Docs, Drive, Gmail, Calendar, Sheets)"
   homepage "https://github.com/n24q02m/workspace"
-  url "https://registry.npmjs.org/@n24q02m/workspace/-/workspace-0.11.0.tgz"
-  sha256 "949bf9a7767607dbe223acfcd3bdd74a1b17fb0bc82ab0643ce00d5e0d59a08c"
+  url "https://registry.npmjs.org/@n24q02m/workspace/-/workspace-0.12.0.tgz"
+  sha256 "ed06621b05a321a505645544f2d66bc0d80227439bd0c178f99d9158177f6be7"
   license "Apache-2.0"
 
   depends_on "node"
@@ -12,8 +12,8 @@ class Workspace < Formula
   # resolved from the published package.json as of its publish time. scripts/bump.py
   # regenerates it.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/workspace-0.11.0.package-lock.json"
-    sha256 "36a5408eecb94772a0a7fe3bce872f4397592bf8662e1e160b3cac063ad0d39f"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/workspace-0.12.0.package-lock.json"
+    sha256 "a7f27d5db65c3eab411dcd84f5a45314054344473f381348eadf0edd8a2e0548"
   end
 
   def install
