@@ -1,7 +1,7 @@
-# n24q02m-telegram 4.29.0: every runtime dependency, exported from
-# n24q02m/telegram@v4.29.0 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/telegram/releases/download/v4.29.0/requirements.lock
-# (sha256 2f64d1b115c4b100cca8980f6ebc5ab404862c779bb0d270cef6d09c6228eb2d).
+# n24q02m-telegram 4.30.0: every runtime dependency, exported from
+# n24q02m/telegram@v4.30.0 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/telegram/releases/download/v4.30.0/requirements.lock
+# (sha256 49eec113c7fefc086d1c59ddd543c8a8367805c2080452f720b01db0613828bd).
 --no-binary pyaes
 aiofile==3.12.3 \
     --hash=sha256:5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017 \
@@ -415,9 +415,9 @@ mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
     --hash=sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
     # via markdown-it-py
-n24q02m-hull==0.13.0 \
-    --hash=sha256:33944221c3b33e802a8dd99e25a7cbe444fc37d503c86d1b7d7147f15ef0332e \
-    --hash=sha256:f7821c229bd01485a34e88609b4d6b91e82b24f560157ce76324579805ac166d
+n24q02m-hull==0.14.0 \
+    --hash=sha256:54d7f186c6ce7960adb1570410ab8f41e99e66fe9c5d14ccf4fba6c53451868d \
+    --hash=sha256:fc1f10d14ade34dbaa73cdb58ac3ce5a3e6fce2c792485ce27e407971fd40ff3
     # via n24q02m-telegram
 openapi-pydantic==0.6.0 \
     --hash=sha256:11f3ac6ad41521fc156381ec587246b0c0ecea523bd9565ed74d3e7fac9d91cd \
@@ -437,9 +437,9 @@ pathable==0.6.0 \
     --hash=sha256:6404b8b82aef5ff0fd478934137128b99b12212ba35afdde5525ca4f8388ea58 \
     --hash=sha256:82c4ca6c98c502ad12e0d4e9779b6210afee93c38990988c8c5d1b49bdcdf566
     # via jsonschema-path
-platformdirs==4.14.8 \
-    --hash=sha256:1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392 \
-    --hash=sha256:96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b
+platformdirs==4.14.9 \
+    --hash=sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d \
+    --hash=sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea
     # via
     #   fastmcp-slim
     #   n24q02m-hull
@@ -917,9 +917,9 @@ typing-inspection==0.4.5 \
     #   mcp
     #   pydantic
     #   pydantic-settings
-uncalled-for==0.6.2 \
-    --hash=sha256:58835db667a85408c7b6d6ad8dfdd74d7713d3be669b46396ba3d2c6a889242d \
-    --hash=sha256:bcac08897ceb7113b52e6c8070eead4da1610ae23e6e0d0e9f2a6c4bba7905cb
+uncalled-for==0.6.3 \
+    --hash=sha256:49aea6916e3f747e086e74694bf0e98dfb6919118fb91f79f9a7e1cdeac595c7 \
+    --hash=sha256:d44a67be315946ff55e75f3dc44baae1ab26834458cbb3efec20f60721e5add4
     # via fastmcp-slim
 uvicorn==0.55.0 \
     --hash=sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c \
