@@ -18,6 +18,9 @@ class Notion < Formula
 
   def install
     resource("lock").stage { buildpath.install Dir["*.json"].first => "package-lock.json" }
+    pkg = JSON.parse(File.read("package.json"))
+    pkg.delete("devDependencies")
+    File.write("package.json", "#{JSON.pretty_generate(pkg)}\n")
     system "npm", "ci", "--omit=dev", "--ignore-scripts", "--no-audit", "--no-fund",
            "--cache=#{HOMEBREW_CACHE}/npm_cache"
     libexec.install Dir["*"]
