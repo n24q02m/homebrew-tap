@@ -1,8 +1,8 @@
 class Telegram < Formula
   desc "Client and bot MCP server and CLI for Telegram"
   homepage "https://github.com/n24q02m/telegram"
-  url "https://files.pythonhosted.org/packages/39/37/32a3d29ecf15fdbd8bc867b19f568adf5a1baa3e510d51f548e8167ce704/n24q02m_telegram-4.30.0-py3-none-any.whl", using: :nounzip
-  sha256 "cfc6d60cd91aeeeccb2de71050618694426808071c91d589406c114e8562b39f"
+  url "https://files.pythonhosted.org/packages/26/cf/79447943b6414173286403979b1cec8337fd7710f035d18e6e1335bb4022/n24q02m_telegram-4.30.1-py3-none-any.whl", using: :nounzip
+  sha256 "70337cf74f28d2f7712b96a91c35677885efc2613bca9a4ccd3a1e784603d397"
   license "Apache-2.0"
 
   depends_on "python@3.13"
@@ -17,13 +17,13 @@ class Telegram < Formula
   # requirements, `build-lock` the build backends of dependencies that publish only an
   # sdist. scripts/bump.py regenerates both on each bump.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/telegram-4.30.0.txt"
-    sha256 "e44eec73cdb3a2b84089339bb7496a46d8e6d8a5ef3ac31406b2e3d56648adb9"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/telegram-4.30.1.txt"
+    sha256 "bdf675583a2b7ff8ea280029b98e90c78d739c4e37ad32715337660b4e270062"
   end
 
   resource "build-lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/telegram-4.30.0.build.txt"
-    sha256 "72529897b0174d2870894adecdb9d8919d31785193d49276f954c7d61571b419"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/telegram-4.30.1.build.txt"
+    sha256 "41584e26c96576581b342565c0b997cd2d6c1293f15efcf4f663f643b12935ce"
   end
 
   def install
