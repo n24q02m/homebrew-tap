@@ -1,6 +1,6 @@
-# n24q02m-mnemo 2.28.0: every runtime dependency, exported from
-# n24q02m/mnemo@v2.28.0 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/mnemo/releases/download/v2.28.0/requirements.lock
+# n24q02m-mnemo 2.28.1: every runtime dependency, exported from
+# n24q02m/mnemo@v2.28.1 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/mnemo/releases/download/v2.28.1/requirements.lock
 # (sha256 58345cce8c3b4f4b42dd06e674f563a463702d41af27009897e69967be9fe81c).
 aiofile==3.12.3 \
     --hash=sha256:5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017 \
