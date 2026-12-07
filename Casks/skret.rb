@@ -33,7 +33,7 @@ cask "skret" do
 
   binary "skret"
 
-  generate_completions_from_executable "skret", "completion",
+  generate_completions_from_executable "skret",
     shell_parameter_format: :cobra,
     shells: [:bash, :zsh, :fish]
 
