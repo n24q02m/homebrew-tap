@@ -1,8 +1,8 @@
 class Fastretrieval < Formula
   desc "Multi-model retrieval runtime for ONNX and GGUF embeddings and reranking"
   homepage "https://github.com/n24q02m/fastretrieval"
-  url "https://files.pythonhosted.org/packages/7d/7a/66a55fcc9e2287e46766de4ac0168340c8ec141136ba28bc0ee694725633/fastretrieval-1.18.0-py3-none-any.whl", using: :nounzip
-  sha256 "9424520d9a87b5d20cbd93e5f91a77a55414c37bbd6f91f2a63761cd09f11b91"
+  url "https://files.pythonhosted.org/packages/7c/49/c7eb0e344e668b9bc8a856d5cd30e996ad9e2c08a3cb39619998a4ceb0fc/fastretrieval-1.18.1-py3-none-any.whl", using: :nounzip
+  sha256 "37cef09a6fc30b30e65cce7ab1a6d23f0ef851eefef3c64c3de9a94f6940d2b3"
   license "Apache-2.0"
 
   depends_on "python@3.13"
@@ -18,13 +18,13 @@ class Fastretrieval < Formula
   # requirements, `build-lock` the build backends of dependencies that publish only an
   # sdist. scripts/bump.py regenerates both on each bump.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/fastretrieval-1.18.0.txt"
-    sha256 "250a5fcd09a6727f4a877ca5092578746d2be24d4cd51e949f932d0c441e35df"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/fastretrieval-1.18.1.txt"
+    sha256 "eed01cd965773885707930a734224e8afb98d883964a797a6c7a4bb3566e5c09"
   end
 
   resource "build-lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/fastretrieval-1.18.0.build.txt"
-    sha256 "5f2de6597a84d2586b807a40abe8cc28c8eb78bb1fe32889d98db645e6ace59c"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/fastretrieval-1.18.1.build.txt"
+    sha256 "5c4682d1a342599b34513af767b23a770bbead3d908ff3159f926125e7466493"
   end
 
   def install
