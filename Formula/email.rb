@@ -1,8 +1,8 @@
 class Email < Formula
   desc "Unified IMAP and SMTP email MCP server and CLI"
   homepage "https://github.com/n24q02m/email"
-  url "https://registry.npmjs.org/@n24q02m/email/-/email-1.49.2.tgz"
-  sha256 "b262a50b5d44c12b998447c13c8bf387a0ec50b15efc59431dc30d0587acfbff"
+  url "https://registry.npmjs.org/@n24q02m/email/-/email-1.49.3.tgz"
+  sha256 "027d9dcac9f38852210369676ae62b67cd1c889fc49cbeabaa1bba6f8f2e6e21"
   license "Apache-2.0"
 
   depends_on "node"
@@ -12,8 +12,8 @@ class Email < Formula
   # resolved from the published package.json as of its publish time. scripts/bump.py
   # regenerates it.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/email-1.49.2.package-lock.json"
-    sha256 "0bfde28eb2c625b115b34004ed37488b60abdc5f1f072b1f9009d20d4e0dca54"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/email-1.49.3.package-lock.json"
+    sha256 "1895ecdd64dbd1acb16f9bf2ad14861e7a8be0fab0ba173babb7ecb8a83f8126"
   end
 
   def install
