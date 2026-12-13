@@ -1,6 +1,6 @@
-# n24q02m-telegram 4.30.2: every runtime dependency, exported from
-# n24q02m/telegram@v4.30.2 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/telegram/releases/download/v4.30.2/requirements.lock
+# n24q02m-telegram 4.30.3: every runtime dependency, exported from
+# n24q02m/telegram@v4.30.3 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/telegram/releases/download/v4.30.3/requirements.lock
 # (sha256 be4a51c3e220af0acb512066194cc6b45b30d2669ea7c499887d00dbc0b36f2c).
 --no-binary pyaes
 aiofile==3.12.3 \
