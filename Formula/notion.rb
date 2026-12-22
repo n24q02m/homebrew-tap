@@ -1,8 +1,8 @@
 class Notion < Formula
   desc "Workspace and document MCP server and CLI for Notion"
   homepage "https://github.com/n24q02m/notion"
-  url "https://registry.npmjs.org/@n24q02m/notion/-/notion-2.49.0.tgz"
-  sha256 "63454f9c5d8c47f606b5c8df36891bb783eb53b511aa89cde58bbf148281c117"
+  url "https://registry.npmjs.org/@n24q02m/notion/-/notion-2.50.0.tgz"
+  sha256 "b594aa71609cc1177a5fc47cb1c35761963986630dce652d8d9f9d9c99608f05"
   license "Apache-2.0"
 
   depends_on "node"
@@ -12,8 +12,8 @@ class Notion < Formula
   # resolved from the published package.json as of its publish time. scripts/bump.py
   # regenerates it.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/notion-2.49.0.package-lock.json"
-    sha256 "5ffb4fbb423149212d5c4fa7d9845d8e780853337ce9fe259e85171739be4bc5"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/notion-2.50.0.package-lock.json"
+    sha256 "821a64a70a3ec24328c914ce91966b166fbe26cc27af4b49e17dca2dacb88320"
   end
 
   def install
