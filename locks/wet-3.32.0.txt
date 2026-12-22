@@ -1,7 +1,7 @@
-# n24q02m-wet 3.31.0: every runtime dependency, exported from
-# n24q02m/wet@v3.31.0 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.31.0/requirements.lock
-# (sha256 709da26287f13a33d52a90e610045d7996fcbf1a04a7371a727a032ad9096b50).
+# n24q02m-wet 3.32.0: every runtime dependency, exported from
+# n24q02m/wet@v3.32.0 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.32.0/requirements.lock
+# (sha256 60440883056318b4a5a50d2442570ceab7b395bf1817ba8fe53d3030c297f598).
 aiofile==3.12.3 \
     --hash=sha256:5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017 \
     --hash=sha256:caa6aa746b5e47e2165f7abd741b6415e49cf4d44fddc0f61844612cc3924d41
@@ -676,9 +676,9 @@ curl-cffi==0.17.1 \
     --hash=sha256:ee47c4c8ae6a5e5893f99008648a6f1cc744ba5d8a42526395597775de589dd6 \
     --hash=sha256:ff04c638ce020e3b2925184f83aa7ef8039557b94c0e3dacf39cc6040a59f254
     # via n24q02m-hull
-cyclopts==5.7.4 \
-    --hash=sha256:3923875e48cc244875f1fded69c804645ffa8625b350309bbfd8cd8f3be54b1a \
-    --hash=sha256:f53dc57356c3d65aa0ae54e255fb5efc72d3c6171919454375120da6ef41bd46
+cyclopts==5.7.6 \
+    --hash=sha256:15ac2481bf797fe04f0fcd6d28fff48932586818c9e1fb80feaf31ea03950105 \
+    --hash=sha256:739ee42152431ec39e1611e3d36f75338a4a217fd78891c0aed95985a62eea7b
     # via fastmcp-slim
 defusedxml==0.7.1 \
     --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
@@ -730,21 +730,22 @@ fastmcp-tasks==4.2.10 \
     --hash=sha256:305c4e7788b2d8225a5c5f0bc376fc59e38795ee947917e51402980318ee1461 \
     --hash=sha256:f0d21de596cf550ed459811c78203beeee7b3797484783ea6500a580ee903ccc
     # via fastmcp
-fastretrieval==1.18.4 \
-    --hash=sha256:427a219693e3871a53945f99ce88baaa73e08dbd262cf3ba575cf278e6630bd7 \
-    --hash=sha256:48bd9ea35555536580b98601160aaea4b049c5eeae8578c4f6ffd77200560ca5
+fastretrieval==1.18.5 \
+    --hash=sha256:49f6a23dbd39f149d01c5df609d27958b021de8fe94e750aa54a65826e8d9630 \
+    --hash=sha256:53834594bad6865403a03209e9adffcf7eecaddd9d130fd51076fdb9c61ce67e
     # via n24q02m-wet
 fastuuid==0.14.0 ; sys_platform == 'unreachable' \
     --hash=sha256:178947fc2f995b38497a74172adee64fdeb8b7ec18f2a5934d037641ba265d26
     # via unclecode-litellm
-filelock==4.5.0 \
-    --hash=sha256:1b2ac1aef79147ee7493314a3e2699cf5d84987f18880b3fd6454fbd16c65a7b \
-    --hash=sha256:a8ddb01559ffd4c9c946fca85ab44e6f02510d6274b95a6a6c465644b953fa36
+filelock==4.5.3 \
+    --hash=sha256:06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9 \
+    --hash=sha256:d61a1ef06e7eb38e07eff592fc365bbb57e1811fc3f916cd571518a1f2743f60
     # via
     #   huggingface-hub
     #   n24q02m-hull
-flatbuffers==25.12.19 \
-    --hash=sha256:7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4
+flatbuffers==26.12.11 \
+    --hash=sha256:9b2ec241bf7e98b82efd06f422308af4a47e5dbe920997caa4debc7318d532ca \
+    --hash=sha256:d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3
     # via onnxruntime
 frozenlist==1.8.0 \
     --hash=sha256:0325024fe97f94c41c08872db482cf8ac4800d80e79222c6b0b7b162d5b13686 \
@@ -1067,9 +1068,9 @@ langchain-protocol==0.0.22 \
     # via
     #   langchain-core
     #   langgraph-sdk
-langgraph==1.3.2 \
-    --hash=sha256:71967acd9efdb1bfad8128195da0632617518513e68bea51f4cc59ce3bf93cc2 \
-    --hash=sha256:b138b2a4194982d4f4f22cd8650b4ec2f8d942cf3008979cea009d96fe60f1d0
+langgraph==1.3.3 \
+    --hash=sha256:33a43da1c942fa2bb8df911108fc879037663d181736f1ad2b417fb6c3f2cb94 \
+    --hash=sha256:971ad22dcb0c3e613ca58f1a1d63a1baa7661cec108ef23eb10b573e0ca5a978
     # via n24q02m-hull
 langgraph-checkpoint==4.3.2 \
     --hash=sha256:60e02eb2c2eefc4c22fb1549f1c90b85ce9617377604596c5f34fbd6af0bd6e9 \
@@ -1081,9 +1082,9 @@ langgraph-prebuilt==1.1.3 \
     --hash=sha256:7b55eb1c2004348b73b9af9e2f81e5f3eda47dcf13d885ccb4195538426c55ce \
     --hash=sha256:7ee72332e925000e3d24d2d491dd0ebb9d3a44dbffe650185943b730a832cf6d
     # via langgraph
-langgraph-sdk==0.4.16 \
-    --hash=sha256:6b91b1b40d31391d1a2308e7654260f44debd8c749582c45498711f291f3e9a3 \
-    --hash=sha256:badefdd0c5751c35ff75404ba212f458605078ebfc2b645b8a31ec238c634217
+langgraph-sdk==0.4.17 \
+    --hash=sha256:aab5b3e41c06c98f3d5e226506f7acb8605e88386c1c5289e57c51e5d425d4fa \
+    --hash=sha256:e73b9e9bc5724fd721a39cfe7e4cb8f2d9660595e2c6eb59bb878d271e725561
     # via langgraph
 langsmith==0.16.12 \
     --hash=sha256:b65956df0c2719847422cc2fbc786b21c231d4d5f98d0c8ed543d0a087c87bb9 \
@@ -1499,9 +1500,9 @@ multidict==7.2.1 \
     # via
     #   aiohttp
     #   yarl
-n24q02m-hull==0.15.2 \
-    --hash=sha256:041883badd4e5746aef07e90e3aec4f99f99df799163e3da6bca07377306740a \
-    --hash=sha256:30c3910bfbdad70f2110895a5b7b2d31c13c64d4e2a4810ec091a700ed15c9e7
+n24q02m-hull==0.15.3 \
+    --hash=sha256:147e798937b891bb2f818094cc1c4d7de38e340cb8fe29e82125b83d48071585 \
+    --hash=sha256:d93a6a89cb5e2991dc4895572c16ecb6143ba8c31b0a4807d3722c600c488f7a
     # via n24q02m-wet
 networkx==3.6.1 ; python_full_version < '3.12' \
     --hash=sha256:26b7c357accc0c8cde558ad486283728b65b6a95d85ee1cd66bafab4c8168509 \
@@ -1626,9 +1627,9 @@ onnxruntime==1.32.0 \
     # via
     #   fastretrieval
     #   magika
-openai==3.66.0 ; sys_platform == 'unreachable' \
-    --hash=sha256:2764e304af68a61827c3f27f9e6aaf613fbdcad7c37a34b098f5a51e5fe4c934 \
-    --hash=sha256:8c7436cd737cc08dc33f6154f284065ebed17643ece9558982efa908fb76e794
+openai==3.68.0 ; sys_platform == 'unreachable' \
+    --hash=sha256:02f47b83d2cb76bc9b6717a41910d142ab5e99c5e1eeed66b1577bcb09f400aa \
+    --hash=sha256:a04a68c6806814da43fef48d889533437f7407b0ac676444447604b6032e006a
     # via unclecode-litellm
 openapi-pydantic==0.6.0 \
     --hash=sha256:11f3ac6ad41521fc156381ec587246b0c0ecea523bd9565ed74d3e7fac9d91cd \
@@ -2116,9 +2117,9 @@ pydantic-settings==2.16.4 \
     # via
     #   fastmcp-slim
     #   n24q02m-wet
-pydocket==0.33.2 \
-    --hash=sha256:70b2703d37afe1b3f9ebd0d68947623b9504f0205f29fa5e8a22df8f09b4a068 \
-    --hash=sha256:8b466ce067afa1ecd50af210fcc8b38ec4ff41f52b733c54f41e49b45c74d4a4
+pydocket==0.36.1 \
+    --hash=sha256:cf2f5e41ecae0f37189c71458f762b12682097cafa76334211a633e3e9d07da8 \
+    --hash=sha256:fe3a8d711530fd361bf2e0d74101610485d43131c856cdc96ab9e9be80406719
     # via fastmcp-tasks
 pyee==13.0.1 \
     --hash=sha256:0b931f7c14535667ed4c7e0d531716368715e860b988770fc7eb8578d1f67fc8 \
@@ -2681,9 +2682,9 @@ snowballstemmer==2.2.0 \
     --hash=sha256:09b16deb8547d3412ad7b590689584cd0fe25ec8db3be37788be3810cbf19cb1 \
     --hash=sha256:c8e1716e83cc398ae16824e5572ae04e0d9fc2c6b985fb0f900f5f0c96ecba1a
     # via crawl4ai
-soupsieve==4.1.4 \
-    --hash=sha256:03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef \
-    --hash=sha256:9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f
+soupsieve==4.1.5 \
+    --hash=sha256:dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e \
+    --hash=sha256:ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646
     # via beautifulsoup4
 sqlalchemy==2.1.10 \
     --hash=sha256:00e8ad332db1bee2f77141aade7a216355359e78707cbfec50b57de0235a35ea \
@@ -2746,9 +2747,9 @@ sqlite-vec==0.1.9 \
     --hash=sha256:4a28dc12fa4b53d7b1dced22da2488fade444e96b5d16fd2d698cd670675cf32 \
     --hash=sha256:4e921e592f24a5f9a18f590b6ddd530eb637e2d474e3b1972f9bbeb773aa3cb9
     # via n24q02m-wet
-sse-starlette==3.7.1 \
-    --hash=sha256:9a8256e3e80a0fdc8d1dec14f2bb0b3f304c99f23a6d4d26c61ff50145761597 \
-    --hash=sha256:c1bb3af0508c6c24cd4ab6257047654bbec01456a424bed36b36e8020cd7a37f
+sse-starlette==3.8.0 \
+    --hash=sha256:c368af8b8ce94ec2d61fd4ac0fb9203c4278ca963db27f1d084906dea9b771f0 \
+    --hash=sha256:cc5261ce8a4bb397131ea72b41cdc23b570c5aee279b66e08ee5e2a324094b65
     # via mcp
 starlette==1.10.0 \
     --hash=sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4 \
@@ -2838,9 +2839,9 @@ tqdm==4.70.1 \
     #   fastretrieval
     #   huggingface-hub
     #   nltk
-trimesh==5.2.4 \
-    --hash=sha256:7df0c41da5733bc55b701d2ad5a22f2100733c006d6a2a83177c39264d0d1b03 \
-    --hash=sha256:8b02945e45eea6021ddd60d29a578c08f5fa1a923056e07e892417e6f2f0acb2
+trimesh==5.2.5 \
+    --hash=sha256:3be5998490fcaaae275b6b1e06bf7d46797f429f1781b7548ebf470072f586cc \
+    --hash=sha256:4e0bc8cfa393a2367d3a08a442f9f41e2de36537cb9f258ce7d7cba2d523f503
     # via alphashape
 truststore==0.10.5 ; sys_platform != 'emscripten' \
     --hash=sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd \
@@ -2900,9 +2901,9 @@ tzdata==2026.6 \
     #   pandas
     #   pydocket
     #   python-dateutil
-uncalled-for==0.6.4 \
-    --hash=sha256:41967c9b51d67f50e98331fe137fe4d7d6143498c0da666c4b76e1f1a90fdcd4 \
-    --hash=sha256:c8ec1b04e44711f8ff3470ef145e99b9284226390310f88be5523c265e0540fd
+uncalled-for==0.7.0 \
+    --hash=sha256:4ab3b32a9467a947597ca1435636b1238e658b6c7a61639e1a2c11f9b3130070 \
+    --hash=sha256:9fd20178d7b485c753b2ea72387e10c23256feefd852ac7e6474d53bd01d718d
     # via
     #   fastmcp-slim
     #   pydocket
@@ -3134,9 +3135,9 @@ win32-setctime==1.2.1 ; sys_platform == 'win32' \
     --hash=sha256:077b35471bf1ff1d71e165c919ddc0cecf51b8e1802f5d820d33a96e2f6717dd \
     --hash=sha256:a9edc685b35414bec69392c866ed82456ad125ac4a6a4b703ec1d8b462d4f477
     # via loguru
-xlsxwriter==3.3.5 \
-    --hash=sha256:428f41ab403564b0c4572112aa1f6ff92bbe2a4a75eb2f18e4e631b8d3645808 \
-    --hash=sha256:655bd84020f3edbff5b5b6bd188d0b9865064c999aafccdae63e44d3f9dadf7e
+xlsxwriter==3.3.6 \
+    --hash=sha256:685797489e0a88470efa96c433ff463e0991edd136ca85f99811f549947efe0b \
+    --hash=sha256:eca2c42e07de1b00a7c32154661c7b52b198cb0efa37774e3d2c4b5d79125593
     # via python-pptx
 xxhash==3.8.2 \
     --hash=sha256:0088260dfa9a12d5de4ce07b45c9e0c8de79e3a1c2db44cb042593ce5e58f498 \
