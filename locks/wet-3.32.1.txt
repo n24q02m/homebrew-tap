@@ -1,7 +1,7 @@
-# n24q02m-wet 3.32.0: every runtime dependency, exported from
-# n24q02m/wet@v3.32.0 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.32.0/requirements.lock
-# (sha256 60440883056318b4a5a50d2442570ceab7b395bf1817ba8fe53d3030c297f598).
+# n24q02m-wet 3.32.1: every runtime dependency, exported from
+# n24q02m/wet@v3.32.1 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.32.1/requirements.lock
+# (sha256 35c0e956b6ffc936d646d362eabc5c5af23ee334f874dfcb1627f0bf95320100).
 aiofile==3.12.3 \
     --hash=sha256:5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017 \
     --hash=sha256:caa6aa746b5e47e2165f7abd741b6415e49cf4d44fddc0f61844612cc3924d41
@@ -1500,9 +1500,9 @@ multidict==7.2.1 \
     # via
     #   aiohttp
     #   yarl
-n24q02m-hull==0.15.3 \
-    --hash=sha256:147e798937b891bb2f818094cc1c4d7de38e340cb8fe29e82125b83d48071585 \
-    --hash=sha256:d93a6a89cb5e2991dc4895572c16ecb6143ba8c31b0a4807d3722c600c488f7a
+n24q02m-hull==0.16.0 \
+    --hash=sha256:06da4fd92e461dfa66cff60d7295ed701958b3aac455b2c75b2209a5b8de2c2e \
+    --hash=sha256:9ba6b908383790128a3520861b8ce3eb937e796d0c3329ab67217ffdf9f051fc
     # via n24q02m-wet
 networkx==3.6.1 ; python_full_version < '3.12' \
     --hash=sha256:26b7c357accc0c8cde558ad486283728b65b6a95d85ee1cd66bafab4c8168509 \
