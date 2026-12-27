@@ -1,8 +1,8 @@
 class Bsr < Formula
   desc "Drop-in python-semantic-release fork with built-in release-safety guards"
   homepage "https://github.com/n24q02m/better-semantic-release"
-  url "https://files.pythonhosted.org/packages/98/c7/5c378bfbb6e3f7d3d1b7028c8f7033011c3d2c8b3de46c40904fbce9cdb8/better_semantic_release-1.17.0-py3-none-any.whl", using: :nounzip
-  sha256 "f685896121386942ff2246e8b67e54a64786a0bc6941667bd4dd131ba8ea1f21"
+  url "https://files.pythonhosted.org/packages/f1/34/365213b722a1503f3859d4388fcf461d1714135c337f9fbdd31b0ddd0640/better_semantic_release-1.17.1-py3-none-any.whl", using: :nounzip
+  sha256 "da5137d4a10018ef0db66e6a0ef502cdf57877216014a51cd0c9f3c86858e25e"
   license "Apache-2.0"
 
   depends_on "python@3.13"
@@ -12,13 +12,13 @@ class Bsr < Formula
   # requirements, `build-lock` the build backends of dependencies that publish only an
   # sdist. scripts/bump.py regenerates both on each bump.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/bsr-1.17.0.txt"
-    sha256 "ac7dcb0e92ecfc290619b6c601d1b0ed4aae09d6c10fa221d9d2d320e3325676"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/bsr-1.17.1.txt"
+    sha256 "02c71cfb5496f51a066773d2fd001f563c34c6852e741a5ed24bb627f6ef2c59"
   end
 
   resource "build-lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/bsr-1.17.0.build.txt"
-    sha256 "8d77d89ae5d41a834719af672eade5e710084fc2292cc0e74a132c84ee0d1fde"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/bsr-1.17.1.build.txt"
+    sha256 "a2387a90ff62617b2f9760b9b453dc8e833a7395a65484967658fe8e002ae4c3"
   end
 
   def install
