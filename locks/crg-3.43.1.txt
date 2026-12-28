@@ -1,6 +1,6 @@
-# n24q02m-crg 3.43.0: every runtime dependency, exported from
-# n24q02m/crg@v3.43.0 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/crg/releases/download/v3.43.0/requirements.lock
+# n24q02m-crg 3.43.1: every runtime dependency, exported from
+# n24q02m/crg@v3.43.1 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/crg/releases/download/v3.43.1/requirements.lock
 # (sha256 c654ee29fe487ac576934a976967d2a9dc0e19aea9d3fa131518f3f474e271d7).
 aiofile==3.14.0 \
     --hash=sha256:24e86426f7717000016a99635561a7c2c010ec4ff8effdaf3a3b3f5ed3a01326 \
