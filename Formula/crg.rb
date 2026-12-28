@@ -1,8 +1,8 @@
 class Crg < Formula
   desc "Code review and AST symbol graph MCP server and CLI"
   homepage "https://github.com/n24q02m/crg"
-  url "https://files.pythonhosted.org/packages/aa/39/7707c1f3ecb9b8281b94f8fe48aa6d71bde80bea4aa5828633d7ec0fc9a1/n24q02m_crg-3.42.1-py3-none-any.whl", using: :nounzip
-  sha256 "ba27f81660bc4c952601d65e6072b5da5166175ac1b113a329b82447d3b04991"
+  url "https://files.pythonhosted.org/packages/33/26/ffcc49b9e75f269d520e0614d35be27ae95c62bc3dd1de62bb8c1b9958e0/n24q02m_crg-3.43.0-py3-none-any.whl", using: :nounzip
+  sha256 "288eb0d5dfc7e7da9381bf6d22bf71e0a5525923223a8472e55aaa6b9a87c26c"
   license "Apache-2.0"
 
   depends_on "python@3.13"
@@ -18,13 +18,13 @@ class Crg < Formula
   # requirements, `build-lock` the build backends of dependencies that publish only an
   # sdist. scripts/bump.py regenerates both on each bump.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/crg-3.42.1.txt"
-    sha256 "6087c96d232a5d35c2404d4519d1282bd9711d81377483f363c7452804866fc1"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/crg-3.43.0.txt"
+    sha256 "818f0b8df3d02be96613c58998c63e4fec539500a07544bb6c3f86fcf2aba74d"
   end
 
   resource "build-lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/crg-3.42.1.build.txt"
-    sha256 "38818de7a6aaf38359b7019e1735ef2331779bccd15d311c34379b62c9c33ae3"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/crg-3.43.0.build.txt"
+    sha256 "9230dfea3f3c65e453c892f8d45f6bbd76d1c7cbedfaa694cc417b8b223d316e"
   end
 
   def install
