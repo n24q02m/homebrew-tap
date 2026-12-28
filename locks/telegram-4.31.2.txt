@@ -1,7 +1,7 @@
-# n24q02m-telegram 4.31.1: every runtime dependency, exported from
-# n24q02m/telegram@v4.31.1 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/telegram/releases/download/v4.31.1/requirements.lock
-# (sha256 471bf7e82199f6eec92cb071476657866fe983508e3aa4faed9edcee8be0f012).
+# n24q02m-telegram 4.31.2: every runtime dependency, exported from
+# n24q02m/telegram@v4.31.2 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/telegram/releases/download/v4.31.2/requirements.lock
+# (sha256 272e5c64a8e0697fcf5d15ad4aa260df641f341953708a4416b9692a4c0af9d1).
 --no-binary pyaes
 aiofile==3.14.0 \
     --hash=sha256:24e86426f7717000016a99635561a7c2c010ec4ff8effdaf3a3b3f5ed3a01326 \
@@ -423,9 +423,9 @@ mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
     --hash=sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
     # via markdown-it-py
-n24q02m-hull==0.16.0 \
-    --hash=sha256:06da4fd92e461dfa66cff60d7295ed701958b3aac455b2c75b2209a5b8de2c2e \
-    --hash=sha256:9ba6b908383790128a3520861b8ce3eb937e796d0c3329ab67217ffdf9f051fc
+n24q02m-hull==0.17.0 \
+    --hash=sha256:041ad732301a3abd70ba25b83e4b64bcef0e5703cdc36b5c9800415205ec1064 \
+    --hash=sha256:9c423771cf2e599a183db2dd111f23fe6f8cf99401e974c7b22dd481ceb3c1ef
     # via n24q02m-telegram
 openapi-pydantic==0.6.0 \
     --hash=sha256:11f3ac6ad41521fc156381ec587246b0c0ecea523bd9565ed74d3e7fac9d91cd \
