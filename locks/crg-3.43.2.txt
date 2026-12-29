@@ -1,7 +1,7 @@
-# n24q02m-crg 3.43.1: every runtime dependency, exported from
-# n24q02m/crg@v3.43.1 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/crg/releases/download/v3.43.1/requirements.lock
-# (sha256 c654ee29fe487ac576934a976967d2a9dc0e19aea9d3fa131518f3f474e271d7).
+# n24q02m-crg 3.43.2: every runtime dependency, exported from
+# n24q02m/crg@v3.43.2 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/crg/releases/download/v3.43.2/requirements.lock
+# (sha256 b20fd1a9ed478d24fcad044caa7dcdff31596d94d4f7a009db71a397c6857768).
 aiofile==3.14.0 \
     --hash=sha256:24e86426f7717000016a99635561a7c2c010ec4ff8effdaf3a3b3f5ed3a01326 \
     --hash=sha256:f1ffb649886ebeae06dc7f756d47006310fd1dfa212f42a740e58f01f0ab04e8
@@ -401,9 +401,9 @@ fastmcp-tasks==4.2.10 \
     --hash=sha256:305c4e7788b2d8225a5c5f0bc376fc59e38795ee947917e51402980318ee1461 \
     --hash=sha256:f0d21de596cf550ed459811c78203beeee7b3797484783ea6500a580ee903ccc
     # via fastmcp
-fastretrieval==1.19.0 \
-    --hash=sha256:85919d811aee259e0cf0fe4db09fb358eb91e5677b3a81c2d847612a245e4d66 \
-    --hash=sha256:952aff028a92cbaeb59fccb92080c3784b17fa880f74567f0be2c896973a3850
+fastretrieval==1.19.1 \
+    --hash=sha256:5812b59632bb52b48794f733c293c918a1403d3f1101e69339b7811b9dc5fb41 \
+    --hash=sha256:c8985357f46b870173b9e56b6b9fe89b7e94c204260a89d123d897e5e09e38d7
     # via n24q02m-crg
 filelock==4.7.0 \
     --hash=sha256:4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b \
@@ -417,9 +417,9 @@ fsspec==2026.9.0 \
     --hash=sha256:0f08147951c8cb31d844c3547d631053b127863b60be04cf06e121333ee0e2fe \
     --hash=sha256:8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f
     # via huggingface-hub
-griffelib==2.4.1 \
-    --hash=sha256:40c028dd2e623f464423f0e11e3c553158f1cf4f1368239a370534d73e1407ff \
-    --hash=sha256:76bc562f936ad1ce198d2cf6d0731bd5c92a7d934b69ef828ef22ee0ffdb62ce
+griffelib==2.5.0 \
+    --hash=sha256:585fde796d3766998962a7cf9b7f8c4764087b54d53d40a1100611456552c1c8 \
+    --hash=sha256:9b920dc4da5bcd5bd14b34a8bc5e757ac43f2b03e580836aaf393210fcec6375
     # via fastmcp-slim
 h11==0.16.0 \
     --hash=sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1 \
@@ -627,9 +627,9 @@ mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
     --hash=sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
     # via markdown-it-py
-n24q02m-hull==0.16.0 \
-    --hash=sha256:06da4fd92e461dfa66cff60d7295ed701958b3aac455b2c75b2209a5b8de2c2e \
-    --hash=sha256:9ba6b908383790128a3520861b8ce3eb937e796d0c3329ab67217ffdf9f051fc
+n24q02m-hull==0.17.1 \
+    --hash=sha256:6ad5281a0adc974bf431c80a70b07b6d6a7b8c350d8d7784551ec8a58d931f65 \
+    --hash=sha256:ec9c3b63dec5491a99b67a34c4f68d736b29941b570c7387a3292c8eb13ed18f
     # via n24q02m-crg
 networkx==3.6.1 ; python_full_version < '3.12' \
     --hash=sha256:26b7c357accc0c8cde558ad486283728b65b6a95d85ee1cd66bafab4c8168509 \
@@ -910,9 +910,9 @@ pydantic-settings==2.16.4 \
     # via
     #   fastmcp-slim
     #   n24q02m-crg
-pydocket==0.36.2 \
-    --hash=sha256:1012581df745a3d9083a6f7be5994944328672b2680673bb4c501a29a98c4b04 \
-    --hash=sha256:240c5f736f4b9a2242ae70c830f454fbb303f1c46629d5ffa5c9bd5d57fdcca8
+pydocket==0.36.3 \
+    --hash=sha256:75349fd6fac3ec35417fcf6e4277a00931c352afc057e3f11cdf59b7b2c8b136 \
+    --hash=sha256:f795775493e1f26d7094fc4e3f393fbfc49ad73b5ebe8b246603ccf396c1e519
     # via fastmcp-tasks
 pygments==2.21.0 \
     --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9 \
