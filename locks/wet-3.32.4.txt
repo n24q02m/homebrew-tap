@@ -1,7 +1,7 @@
-# n24q02m-wet 3.32.3: every runtime dependency, exported from
-# n24q02m/wet@v3.32.3 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.32.3/requirements.lock
-# (sha256 ba029859589ffc76b559b5c13d199953214b66c9a167b3adcd4a382eb9b5e54d).
+# n24q02m-wet 3.32.4: every runtime dependency, exported from
+# n24q02m/wet@v3.32.4 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/wet/releases/download/v3.32.4/requirements.lock
+# (sha256 b5df28c67f2525bbd7bdc0e43dad14ef1676c26b1e07262556e6cf14eb1113be).
 aiofile==3.14.0 \
     --hash=sha256:24e86426f7717000016a99635561a7c2c010ec4ff8effdaf3a3b3f5ed3a01326 \
     --hash=sha256:f1ffb649886ebeae06dc7f756d47006310fd1dfa212f42a740e58f01f0ab04e8
@@ -560,10 +560,12 @@ colorama==0.4.6 ; sys_platform == 'win32' \
     #   loguru
     #   tqdm
     #   typer
-crawl4ai==0.9.6 \
-    --hash=sha256:2279e244bb73c2bbdfb2aff8dcfb957a7b2a1910a7fe680ac3df5512b9720a49 \
-    --hash=sha256:38471aabd137ebb26e487b4fba74cee77460b52c1ad9bb80bba854fcced33adb
-    # via n24q02m-hull
+crawl4ai==0.9.7 \
+    --hash=sha256:467d24e60e218d1372f5d314dac0faf5e8b6983f4419a0e2a3e2732281cab949 \
+    --hash=sha256:ed392f4e3295b9f966d1b1e64a6d71b576c40fa2efd25d535c71ef417347714d
+    # via
+    #   n24q02m-hull
+    #   n24q02m-wet
 cronsim==2.9 \
     --hash=sha256:fcee664c9a206ac06913d8fc4b41b5fc1bd9c38b8242b0d5cb14d21f142b8bda
     # via pydocket
