@@ -1,5 +1,5 @@
-# better-semantic-release 1.18.0: every runtime dependency, exported from
-# n24q02m/better-semantic-release@v1.18.0 wheel METADATA by scripts/bump.py.
+# better-semantic-release 1.18.1: every runtime dependency, exported from
+# n24q02m/better-semantic-release@v1.18.1 wheel METADATA by scripts/bump.py.
 annotated-types==0.9.0 \
     --hash=sha256:11f17b0eb9a5cfd57c449c85cc6e642cd0f741ed77b0f9edd66b90d1b693aeb4 \
     --hash=sha256:aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0
@@ -508,9 +508,9 @@ pydantic-core==2.50.5 \
 pygments==2.21.1 \
     --hash=sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6 \
     --hash=sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d
-python-gitlab==9.0.1 \
-    --hash=sha256:175cd7f2f2eb65fa40e2a1f8bf2d72a8bd262b0c384242ad9971eb2d114e0daf \
-    --hash=sha256:e494d3b727cf6ca4a398e65b7122b867c769bbd2d0a2ae5dcbe3331511c58c82
+python-gitlab==9.1.0 \
+    --hash=sha256:1042639bd1422bff8231472bfb708166ce4f7252bf7c78efe1e5f6033267bffa \
+    --hash=sha256:70facb651aa05adc344cb4ea7b27868853f766c67bfbd4e4742dba9440a0f2b4
 requests==2.34.2 \
     --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0 \
     --hash=sha256:f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed
