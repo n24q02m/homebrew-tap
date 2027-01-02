@@ -1,8 +1,8 @@
 class Mnemo < Formula
   desc "Episodic and semantic memory MCP server and CLI"
   homepage "https://github.com/n24q02m/mnemo"
-  url "https://files.pythonhosted.org/packages/1c/88/9808e95ea67f51361a1b803038d15a16d7185064992611d4c415068e8b28/n24q02m_mnemo-2.31.1-py3-none-any.whl", using: :nounzip
-  sha256 "6c1561b0efb5eaa4fb6e58cf6e036b6fa9fe9ea8d87946c9c73f2b3c19e635af"
+  url "https://files.pythonhosted.org/packages/37/a6/1d423d71eea1c84e487e30f261dcef69d22b9febe25745337bcb2eb31acd/n24q02m_mnemo-2.31.2-py3-none-any.whl", using: :nounzip
+  sha256 "44e853188b34a2da9779342d57fdbdf96ac1c0ea984f091b816a47cb0417b6a3"
   license "Apache-2.0"
 
   depends_on "python@3.13"
@@ -18,13 +18,13 @@ class Mnemo < Formula
   # requirements, `build-lock` the build backends of dependencies that publish only an
   # sdist. scripts/bump.py regenerates both on each bump.
   resource "lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/mnemo-2.31.1.txt"
-    sha256 "f36a1f8985952e0503fcc19674a2d0ff088cce8bf498a8bd36fdd0abe10bdf50"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/mnemo-2.31.2.txt"
+    sha256 "0a65a26ff543a2ed4e32ef681e2b9a31a15cfcb9d087a1769a989dfab582d1aa"
   end
 
   resource "build-lock" do
-    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/mnemo-2.31.1.build.txt"
-    sha256 "95d9d75f1a370994aa5293f253d933e59b66e932cb331c2ce1696dbe026ba1c9"
+    url "https://raw.githubusercontent.com/n24q02m/homebrew-tap/main/locks/mnemo-2.31.2.build.txt"
+    sha256 "894dd23af8aa62c1dbfbc0a24cea5cadc7fb0dee5acbbf99f790e5800369551e"
   end
 
   def install
