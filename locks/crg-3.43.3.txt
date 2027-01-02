@@ -1,7 +1,7 @@
-# n24q02m-crg 3.43.2: every runtime dependency, exported from
-# n24q02m/crg@v3.43.2 uv.lock by scripts/bump.py.
-# Identical to the release asset https://github.com/n24q02m/crg/releases/download/v3.43.2/requirements.lock
-# (sha256 b20fd1a9ed478d24fcad044caa7dcdff31596d94d4f7a009db71a397c6857768).
+# n24q02m-crg 3.43.3: every runtime dependency, exported from
+# n24q02m/crg@v3.43.3 uv.lock by scripts/bump.py.
+# Identical to the release asset https://github.com/n24q02m/crg/releases/download/v3.43.3/requirements.lock
+# (sha256 64d79ba9179ae2f0230a79bd4ad0cc251b16ab2a59404bd8aeb7cb506850f12c).
 aiofile==3.14.0 \
     --hash=sha256:24e86426f7717000016a99635561a7c2c010ec4ff8effdaf3a3b3f5ed3a01326 \
     --hash=sha256:f1ffb649886ebeae06dc7f756d47006310fd1dfa212f42a740e58f01f0ab04e8
@@ -361,9 +361,9 @@ cryptography==51.0.1 \
     #   joserfc
     #   n24q02m-hull
     #   pyjwt
-cyclopts==5.8.1 \
-    --hash=sha256:04fc8b9c62d0972a484dda2c0d185fec7bc3130cc499e13384019ab4c705b402 \
-    --hash=sha256:7c53515e5e7b63f19c6b8aa41f62ac867d55eb1879892c1f25e817be5147733b
+cyclopts==5.9.0 \
+    --hash=sha256:93ffd06566f431fa1bb2b7f1f67f2cc9177b3f41878aa03c857696324acf0a3f \
+    --hash=sha256:b356fb0133ed7a26286135b7799d4e0328bb141ce185059cbe64d773d07190a6
     # via fastmcp-slim
 defusedxml==0.7.1 \
     --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
@@ -385,25 +385,25 @@ exceptiongroup==1.3.2 \
     --hash=sha256:41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af \
     --hash=sha256:ca82e69f0cb535fbde934885744b67669a3efddd50fe7bc00d3398839fcaddec
     # via fastmcp-slim
-fastmcp==4.2.10 \
-    --hash=sha256:1a1d4388480eb09ea4597a414cf3400b89bd06d12d9d47d4ac70fc072964deb6 \
-    --hash=sha256:3bf4e2e8efdd6ea96a84bbc091249edb575dd9ac6566eed3bcd748d6247f9943
+fastmcp==4.2.11 \
+    --hash=sha256:85f89f73cc5fd942c7f7eb5f36716fc4addbe20d740c1e23886453eff46ec0b9 \
+    --hash=sha256:e27edb678f0c30f586ba97f504e84bbb4726e2ca0e20ae5f75e82579e17f7a3f
     # via
     #   n24q02m-crg
     #   n24q02m-hull
-fastmcp-slim==4.2.10 \
-    --hash=sha256:9f766c00705f6922cd005a5d177439dc7957538ef4870457b9ca7b85b918b2d5 \
-    --hash=sha256:dc0513078d42a5f4382c827ea137fa72a7e437040d2233881a36be7c3e22d4cd
+fastmcp-slim==4.2.11 \
+    --hash=sha256:0fd9cd6a10602eafe78359dc35d07d22fd11f6238d9fe837d8adf77370ddbfb2 \
+    --hash=sha256:a7ca6d08c609a645ffb8931c37b4a5c7efbabdc8a965871f9ae3885c658e3649
     # via
     #   fastmcp
     #   fastmcp-tasks
-fastmcp-tasks==4.2.10 \
-    --hash=sha256:305c4e7788b2d8225a5c5f0bc376fc59e38795ee947917e51402980318ee1461 \
-    --hash=sha256:f0d21de596cf550ed459811c78203beeee7b3797484783ea6500a580ee903ccc
+fastmcp-tasks==4.2.11 \
+    --hash=sha256:53ba4d0a28ce345ec042f34c89d8285fe6962118cc260e954e2af1e887ec561e \
+    --hash=sha256:7dab6339a40b8f90b7aa544cd453b6b4f2690a85a571a9437b0f8334717b8968
     # via fastmcp
-fastretrieval==1.19.1 \
-    --hash=sha256:5812b59632bb52b48794f733c293c918a1403d3f1101e69339b7811b9dc5fb41 \
-    --hash=sha256:c8985357f46b870173b9e56b6b9fe89b7e94c204260a89d123d897e5e09e38d7
+fastretrieval==1.19.2 \
+    --hash=sha256:3ebb1605e058d4049f9ca76196ad764f82c7a89e2b7b0c71d32f6833ded88e6d \
+    --hash=sha256:496134a019bf7f44f1fb19c4349a8d8fecebd7044f37a922f9e7d321f4701dd8
     # via n24q02m-crg
 filelock==4.7.0 \
     --hash=sha256:4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b \
@@ -453,9 +453,9 @@ httpcore==1.0.9 \
     # via
     #   httpx
     #   n24q02m-hull
-httpcore2==2.18.1 ; sys_platform != 'emscripten' \
-    --hash=sha256:102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e \
-    --hash=sha256:7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252
+httpcore2==2.18.2 ; sys_platform != 'emscripten' \
+    --hash=sha256:a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d \
+    --hash=sha256:cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9
     # via httpx2
 httpx==0.29.0 \
     --hash=sha256:6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1 \
@@ -464,9 +464,9 @@ httpx==0.29.0 \
     #   huggingface-hub
     #   n24q02m-crg
     #   n24q02m-hull
-httpx2==2.18.1 \
-    --hash=sha256:72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372 \
-    --hash=sha256:f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6
+httpx2==2.18.2 \
+    --hash=sha256:2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db \
+    --hash=sha256:fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9
     # via
     #   fastmcp-slim
     #   mcp
@@ -611,15 +611,15 @@ markupsafe==3.0.4 \
     --hash=sha256:fa95848c929b6a75f6848d3c9793e59db365ee436776e57db835cdbfa79ba977 \
     --hash=sha256:fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3
     # via mako
-mcp==2.4.0 \
-    --hash=sha256:17eaeb940d1f8e379b9fd18af621f33cfcafc6928a17b28bfe51285c58565875 \
-    --hash=sha256:d34b032a711ba9228d8e313bdb5d3c47faaeee5e8af0a837e232e6aeb8e126bf
+mcp==2.4.1 \
+    --hash=sha256:172d0b4eca9ec477363d66482792d4f94fffed40d63983403bf4ed9d179f0681 \
+    --hash=sha256:9617ceb4193b1f6600c38749a71a5ec707fbc1201f8ae5bff2d951252eb5030d
     # via
     #   fastmcp-slim
     #   n24q02m-crg
-mcp-types==2.4.0 \
-    --hash=sha256:d1506a9032d6f94fb3b7adaf00cd63315e7c73e7c19a43bbb1f22634daf48c7d \
-    --hash=sha256:e4894e2cdea74d676929e7a79d18f48651d4d550be9ef2a4f56287493f8aad53
+mcp-types==2.4.1 \
+    --hash=sha256:330e190ecf6bf41386cf101fd275545f68479887c2c44d622658d749b367295a \
+    --hash=sha256:7de6ba58ee5448a5609e7b78781c84bea90d6dbf624eaee0f62ff1adc8be8f3a
     # via
     #   fastmcp-slim
     #   mcp
@@ -627,9 +627,9 @@ mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
     --hash=sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
     # via markdown-it-py
-n24q02m-hull==0.17.1 \
-    --hash=sha256:6ad5281a0adc974bf431c80a70b07b6d6a7b8c350d8d7784551ec8a58d931f65 \
-    --hash=sha256:ec9c3b63dec5491a99b67a34c4f68d736b29941b570c7387a3292c8eb13ed18f
+n24q02m-hull==0.17.2 \
+    --hash=sha256:07a083288b9b71b09614ea766ee79852a93336e19e23158fcc59c9a4c34f5463 \
+    --hash=sha256:5fb0f16ea160ceb41a8f2a3a981e24a03c0b08ea180aaf77aa09acb6bfe538d0
     # via n24q02m-crg
 networkx==3.6.1 ; python_full_version < '3.12' \
     --hash=sha256:26b7c357accc0c8cde558ad486283728b65b6a95d85ee1cd66bafab4c8168509 \
@@ -914,9 +914,9 @@ pydocket==0.36.3 \
     --hash=sha256:75349fd6fac3ec35417fcf6e4277a00931c352afc057e3f11cdf59b7b2c8b136 \
     --hash=sha256:f795775493e1f26d7094fc4e3f393fbfc49ad73b5ebe8b246603ccf396c1e519
     # via fastmcp-tasks
-pygments==2.21.0 \
-    --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9 \
-    --hash=sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c
+pygments==2.21.1 \
+    --hash=sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6 \
+    --hash=sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d
     # via
     #   n24q02m-crg
     #   rich
@@ -1298,6 +1298,7 @@ truststore==0.10.5 ; sys_platform != 'emscripten' \
     --hash=sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd \
     --hash=sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c
     # via
+    #   fastmcp-slim
     #   httpcore2
     #   httpx2
 typer==0.29.5 \
